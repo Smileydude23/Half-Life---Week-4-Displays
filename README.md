@@ -1,5 +1,13 @@
 # Half-Life---Week-4-Displays
-My project for week 4 of Half Life, designing a display. This is both a clock, and an environmental sensor. The PCB has a 4-digit 7-segment display, a real time clock module (ds3231s), a temperature/humidity sensor(dht11), a rotary encoder for navigation between different menus (ec11), and a connector for a strip of RGB LEDs (NeoPixels). The wiring for this PCB is horrible because I just started connecting dots until they couldn't, switched to back copper to do more, then used vias when I couldn't connect anymore (vias are a goated wiring function). The PCB also has 2 LEDs to indicate whether the time is AM or PM.
+My project for week 4 of Half Life, designing a display. This is both a clock, and an environmental sensor. The PCB has a 4-digit 7-segment display (CA56-12EWA)(U5), an LED Driver for the display (TM1637)(U1), a real time clock module (ds3231s)(U3), a temperature/humidity sensor (dht11)(U4), a rotary encoder for navigation between different menus (ec11)(SW1), and a connector for a strip of RGB LEDs to border the entire clock for design purposes (NeoPixels)(J1). The wiring for this PCB is horrible because I just started connecting dots until they couldn't, switched to back copper to do more, then used vias when I couldn't connect anymore (vias are a goated wiring function). The PCB also has 2 LEDs to indicate whether the time is AM (D1) or PM (D2).
+
+This project is coded to have 3 menus. 
+- Time Mode
+- Temperature Mode
+- Humidity Mode
+
+Because the rotary encoder also doubles as a button, rotating the encoder changes the display brightness and pressing the encoder changes the menu mode. If you press button while showing time	it shows temperature, then if you press the button while showing temperature	it shows humidity, and finally if you press the button while showing humidity it goes back to time. If you haven't pressed the button for over 15 seconds, it automatically goes to time mode. 
+
 | Part | Qty | Unit Price (USD) | Total (USD) | Vendor |
 | :--- | :---: | :---: | :---: | :--- |
 | **Seeeduino Seeed Studio XIAO ESP32-C3** <br> | 1 | $1.01 | $1.01 | Aliexpress |
