@@ -24,6 +24,15 @@ Because the rotary encoder also doubles as a button, rotating the encoder change
 | **EC11 Rotary Encoder** <br> | 1 | $4.15 | $4.15 | Aliexpress |
 | **Tax & shipping** <br> *for the whole order* | - | - | $12.46 | - |
 | **Total Funding Used** | | | **$30.01** / $30.00 | |
+
+# Added C1 in parallel (reviewer look at this)
+<img width="757" height="607" alt="Screenshot 2026-12-19 112035" src="https://github.com/user-attachments/assets/32cbb937-2922-4f21-b6f4-a97a61923bce" />
+<img width="965" height="668" alt="Screenshot 2026-12-19 112015" src="https://github.com/user-attachments/assets/d66edaa1-19a7-436e-86e2-a5f308836343" />
+<img width="626" height="662" alt="Screenshot 2026-12-19 111948" src="https://github.com/user-attachments/assets/5ccca721-10fc-43ea-b80f-4e59c5a69329" />
+<img width="542" height="312" alt="Screenshot 2026-12-19 110748" src="https://github.com/user-attachments/assets/3a2a701b-edc0-49a7-aeb4-71e8273afc6c" />
+
+
+# Images
 <img width="735" height="547" alt="Screenshot 2026-10-26 213911" src="https://github.com/user-attachments/assets/850209e0-5516-4ad6-b421-8f542f7642ca" />
 (best artist of all time frfr)
 <img width="1017" height="641" alt="Screenshot 2026-10-30 203252" src="https://github.com/user-attachments/assets/b4c285c2-d566-4187-bede-b0f0ef1cbe2e" />
