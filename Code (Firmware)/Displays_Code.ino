@@ -9,11 +9,11 @@
 #define PIN_SDA       4
 #define PIN_SCL       5
 #define PIN_NEODATA   6
-#define PIN_ENC_A     7
-#define PIN_ENC_B     8
-#define PIN_S1        9
-#define PIN_LED_1     10
-#define PIN_LED_2     11
+#define PIN_ENC_A     43
+#define PIN_ENC_B     44
+#define PIN_S1        7
+#define PIN_LED_1     8
+#define PIN_LED_2     9
 #define DHTTYPE DHT11
 #define NUM_PIXELS 20
 
