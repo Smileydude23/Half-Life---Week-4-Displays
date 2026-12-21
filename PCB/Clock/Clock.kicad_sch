@@ -3789,16 +3789,16 @@
 		(uuid "47669e2f-5b13-4092-9237-d9172b529969")
 	)
 	(junction
-		(at 66.04 19.05)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7a9b3450-f527-4c8b-bffe-f373be85c148")
-	)
-	(junction
 		(at 162.56 29.21)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8b1ad524-6839-467a-bf86-922e8fef187f")
+	)
+	(junction
+		(at 63.5 26.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a241a085-e20a-4de7-a5e7-c090263b1af7")
 	)
 	(junction
 		(at 158.75 46.99)
@@ -3811,12 +3811,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d5673c45-fc15-4cb3-8c36-c33199c8c42a")
-	)
-	(junction
-		(at 66.04 26.67)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e1cbe46f-7b4f-47c7-9af1-4cb392f8e4f8")
 	)
 	(no_connect
 		(at 27.94 49.53)
@@ -3849,16 +3843,6 @@
 	(no_connect
 		(at 63.5 44.45)
 		(uuid "eebd08cb-6262-4c20-b126-cab4feb3e4f6")
-	)
-	(wire
-		(pts
-			(xy 71.12 19.05) (xy 66.04 19.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "005c53de-0f1b-4bbf-9bfa-b3bc1c9a396e")
 	)
 	(wire
 		(pts
@@ -4039,16 +4023,6 @@
 			(type default)
 		)
 		(uuid "249f75ee-8bb1-47cb-b910-473036e4ff7e")
-	)
-	(wire
-		(pts
-			(xy 66.04 26.67) (xy 71.12 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "24f65726-deac-4ecb-86d1-736a85b06024")
 	)
 	(wire
 		(pts
@@ -4362,6 +4336,16 @@
 	)
 	(wire
 		(pts
+			(xy 63.5 22.86) (xy 63.5 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8259294f-d272-46ae-8bf3-1dc64053b2cc")
+	)
+	(wire
+		(pts
 			(xy 121.92 82.55) (xy 121.92 83.82)
 		)
 		(stroke
@@ -4509,16 +4493,6 @@
 			(type default)
 		)
 		(uuid "b0d3872d-698b-490e-b126-2c128e06b286")
-	)
-	(wire
-		(pts
-			(xy 66.04 19.05) (xy 66.04 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b19f221c-f42d-490d-bb0d-66c0adff26d5")
 	)
 	(wire
 		(pts
@@ -4699,16 +4673,6 @@
 			(type default)
 		)
 		(uuid "edb93578-826c-470a-8d88-1f5ff4e763be")
-	)
-	(wire
-		(pts
-			(xy 63.5 26.67) (xy 66.04 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f0879982-5676-4113-82b2-e400cce90bf9")
 	)
 	(wire
 		(pts
@@ -6061,7 +6025,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 71.12 22.86 0)
+		(at 67.31 22.86 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6072,29 +6036,27 @@
 		(fields_autoplaced yes)
 		(uuid "3af03626-0c0e-49a9-9250-b7c5381bea64")
 		(property "Reference" "C1"
-			(at 74.93 21.5899 0)
+			(at 67.31 15.24 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "0.1µF"
-			(at 74.93 24.1299 0)
+			(at 67.31 17.78 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_THT:CP_Axial_L10.0mm_D4.5mm_P15.00mm_Horizontal"
-			(at 72.0852 26.67 0)
+			(at 71.12 21.8948 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6105,7 +6067,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 22.86 0)
+			(at 67.31 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6116,7 +6078,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 71.12 22.86 0)
+			(at 67.31 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6127,7 +6089,7 @@
 			)
 		)
 		(property "MPN" ""
-			(at 71.12 22.86 0)
+			(at 67.31 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6138,7 +6100,7 @@
 			)
 		)
 		(property "OC_FARNELL" ""
-			(at 71.12 22.86 0)
+			(at 67.31 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6149,7 +6111,7 @@
 			)
 		)
 		(property "OC_NEWARK" ""
-			(at 71.12 22.86 0)
+			(at 67.31 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6160,7 +6122,7 @@
 			)
 		)
 		(property "PACKAGE" ""
-			(at 71.12 22.86 0)
+			(at 67.31 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6171,7 +6133,7 @@
 			)
 		)
 		(property "SUPPLIER" ""
-			(at 71.12 22.86 0)
+			(at 67.31 22.86 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6999,6 +6961,85 @@
 			(project "Clock"
 				(path "/51b35aaf-5820-40ea-bd60-f9c4c1228090"
 					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 63.5 26.67 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "896379f6-a786-44e3-b766-b9cbac2963d0")
+		(property "Reference" "#PWR02"
+			(at 59.69 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 67.31 26.6699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 63.5 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 63.5 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2d34a090-694b-4acb-adb4-fc73d61be7b0")
+		)
+		(instances
+			(project "Clock"
+				(path "/51b35aaf-5820-40ea-bd60-f9c4c1228090"
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -8477,6 +8518,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 71.12 22.86 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d36b06f1-46f8-4291-8c14-4ffc8ee373dc")
+		(property "Reference" "#PWR06"
+			(at 77.47 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 74.93 22.8599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 71.12 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 71.12 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 71.12 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bd45669a-b735-465b-ba24-15b1ee330f3b")
+		)
+		(instances
+			(project "Clock"
+				(path "/51b35aaf-5820-40ea-bd60-f9c4c1228090"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 83.82 118.11 0)
 		(unit 1)
@@ -8939,84 +9059,6 @@
 			(project "Clock"
 				(path "/51b35aaf-5820-40ea-bd60-f9c4c1228090"
 					(reference "U6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 66.04 19.05 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f990c7b3-e58a-4321-a789-20feeea68b05")
-		(property "Reference" "#PWR02"
-			(at 66.04 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 66.04 13.97 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 66.04 19.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 66.04 19.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 66.04 19.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "09c0c7e9-edd6-4c13-9169-8067d6be4659")
-		)
-		(instances
-			(project "Clock"
-				(path "/51b35aaf-5820-40ea-bd60-f9c4c1228090"
-					(reference "#PWR02")
 					(unit 1)
 				)
 			)
